@@ -1,0 +1,1 @@
+import{En as e}from"./index-CH6l_1a8.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
