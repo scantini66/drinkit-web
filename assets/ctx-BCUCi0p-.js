@@ -1,1 +1,0 @@
-import{jn as e}from"./index-BJG3SC9A.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
