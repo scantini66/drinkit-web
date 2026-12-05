@@ -1,0 +1,1 @@
+import{jn as e}from"./index-BeC-uJaG.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
