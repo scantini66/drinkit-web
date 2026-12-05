@@ -1,1 +1,0 @@
-import{On as e}from"./index-08HSLQLA.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
