@@ -1,1 +1,0 @@
-import{Jn as e}from"./index-CcfrxHLC.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
