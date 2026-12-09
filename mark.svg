@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g transform="translate(253 256) scale(0.95) translate(-257 -208)">
+    <g transform="rotate(-10 256 256)">
+      <!-- stem and foot -->
+      <path d="M256 300V390M172 390H340" fill="none" stroke="#f6f2e7" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- the drink: soft V, sits a touch below the rim -->
+      <path d="M104 170H408C368 222 323 268 272 308Q256 320.5 240 308C189 268 144 222 104 170Z" fill="#ffc53d" stroke="#ffc53d" stroke-width="10" stroke-linejoin="round"/>
+      <!-- highlight -->
+      <path d="M147 197Q160 216 177 235" fill="none" stroke="#f6f2e7" stroke-width="14" stroke-linecap="round"/>
+      <!-- rim -->
+      <path d="M96 140H404" fill="none" stroke="#f6f2e7" stroke-width="34" stroke-linecap="round"/>
+      <!-- cherry on the corner of the glass: it is also the +1 (kept upright) -->
+      <g transform="rotate(10 410 126)">
+        <circle cx="410" cy="126" r="68" fill="#ff7a66" stroke="#13153a" stroke-width="16"/>
+        <path d="M422 74C425 50 438 34 458 26" fill="none" stroke="#ff7a66" stroke-width="22" stroke-linecap="round"/>
+        <path d="M385 126H435M410 101V151" fill="none" stroke="#13153a" stroke-width="22" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

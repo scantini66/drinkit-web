@@ -1,0 +1,1 @@
+import{Jn as e}from"./index-CGlf6ckn.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
