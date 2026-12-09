@@ -1,1 +1,0 @@
-var e=e=>[{id:`inv-noa`,name:e===`fr`?`Chez Noa`:`Noa's place`,host:`noa`,players:4},{id:`inv-lou`,name:e===`fr`?`Anniv de Lou`:`Lou's birthday`,host:`lou`,players:6}],t={"inv-noa":[`noa`,`me`,`lou`,`max`],"inv-lou":[`lou`,`me`,`noa`,`max`,`eli`]};function n(n,r){let i=e(r).find(e=>e.id===n);return{host:i.host,name:i.name,crowd:t[n]}}export{e as demoInvites,n as demoJoin};

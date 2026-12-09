@@ -1,0 +1,1 @@
+import{Yn as e}from"./index-kZ9dmlzw.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
