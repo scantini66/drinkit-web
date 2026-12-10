@@ -1,1 +1,0 @@
-import{Yn as e}from"./index-CTZPbQUL.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
