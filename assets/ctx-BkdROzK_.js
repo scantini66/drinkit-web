@@ -1,1 +1,0 @@
-import{$n as e}from"./index-CAVrCmXn.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
