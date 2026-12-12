@@ -1,0 +1,1 @@
+import{$n as e}from"./index-B8nzWdU3.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
