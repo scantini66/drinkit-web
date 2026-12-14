@@ -1,0 +1,1 @@
+function e(e,t,n){return e.flatMap((e,r)=>e?[{player:r,penalty:(t[r]??!0)||n?`point`:`choice`}]:[])}export{e as t};
