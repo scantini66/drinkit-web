@@ -1,1 +1,0 @@
-import{tr as e}from"./index-Byl6Yb-M.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
