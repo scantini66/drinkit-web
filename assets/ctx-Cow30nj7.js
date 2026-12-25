@@ -1,1 +1,0 @@
-import{tr as e}from"./index-DgrkD2-d.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};

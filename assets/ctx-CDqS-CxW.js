@@ -1,0 +1,1 @@
+import{tr as e}from"./index-BfWdoO7-.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
