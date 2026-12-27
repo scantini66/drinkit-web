@@ -1,1 +1,0 @@
-import{tr as e}from"./index-DK_v-zVz.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};

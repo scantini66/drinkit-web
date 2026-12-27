@@ -1,0 +1,1 @@
+import{fr as e}from"./index-TRLEsrih.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
