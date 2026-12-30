@@ -1,0 +1,1 @@
+import{pr as e}from"./index-DACyTqQf.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};

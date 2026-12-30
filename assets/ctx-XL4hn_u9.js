@@ -1,1 +1,0 @@
-import{pr as e}from"./index-BTG_uu1p.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
