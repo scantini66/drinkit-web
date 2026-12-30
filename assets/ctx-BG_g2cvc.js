@@ -1,1 +1,0 @@
-import{fr as e}from"./index-C8SX5nNl.js";var t=(0,e().createContext)({quit:()=>{},stake:``});export{t};
